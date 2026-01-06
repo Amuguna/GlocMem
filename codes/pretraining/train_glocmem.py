@@ -259,8 +259,6 @@ if __name__ == "__main__":
         task_type="CAUSAL_LM"
     )
 
-    # wandb.init(project=project_name)
-
     # ====================
     # Glocmem Configuration
     # ====================

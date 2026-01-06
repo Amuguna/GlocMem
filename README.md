@@ -88,7 +88,3 @@ Troubleshooting
 - Tokenizer BOS missing (e.g., some Qwen variants): the code attempts to set `<|im_start|>`; otherwise it raises a clear error.
 - Missing NLTK data: install `punkt` as noted above.
 - Memory embeddings not found: prediction scripts expect `global_memory_embeddings.pt` and `local_memory_embeddings.pt` (or `memory_embeddings.pt`) in the LoRA directory.
-
-License
--------
-See [LICENSE](LICENSE).
