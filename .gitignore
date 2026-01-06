@@ -1,0 +1,108 @@
+# === Python / Jupyter ===
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+*.eggs
+*.whl
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual envs
+.env
+.venv/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# === Data and datasets ===
+# local dataset folders
+dataset/
+datasets/
+# project-specific dataset (pile subset)
+dataset/pile-uncopyrighted/
+dataset/pile-uncopyrighted/*
+# compressed dataset files
+*.zst
+*.parquet
+*.csv
+*.jsonl
+
+# === Models / checkpoints (large) ===
+models/
+checkpoints/
+checkpoints-*/
+deep*seep/
+deepspeed/
+*.ckpt
+*.pt
+*.bin
+*.safetensors
+
+# ignore model files under nested folders too
+**/models/
+**/checkpoints/
+**/*.safetensors
+
+# === Logs and experiment runs ===
+logs/
+run-*/
+wandb/
+mlruns/
+runs/
+
+# Ignore wandb runs created inside code subfolders
+codes/**/wandb/
+codes/**/wandb/*
+codes/prediction/predictions/*
+# === Caches ===
+.huggingface/
+hf_cache/
+transformers_cache/
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# === Secrets & keys ===
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+aws_credentials
+*.env
+secrets.json
+*.gpg
+
+# === Archives / binaries / media ===
+*.zip
+*.tar
+*.tgz
+*.gz
+*.bz2
+*.7z
+*.mp4
+*.wav
+
+# === Build / packaging ===
+dist/
+build/
+
+# === Misc personal settings ===
+.vscode/
+.idea/
+
+prediction/predictions/*
+pretraining/*.sh
+finetuning/*.sh
+
+codes/prediction/results
+# End of file
